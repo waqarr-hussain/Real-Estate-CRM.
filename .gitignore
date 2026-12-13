@@ -1,0 +1,28 @@
+﻿.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+
+# Backup files
+*_backup.py
+*_corrupt_backup.py
+*.backup
+
+# Python cache
+__pycache__/
+
+# Local database and migration backups
+backups/
+*.dump
+
+# Local audit reports
+backend_audit.txt
+complete_backend_audit.txt
+remaining_audit.txt
+
+# Before-auth and temporary backup files
+*_before_*.py
